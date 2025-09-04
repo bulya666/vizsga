@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lato&display=swap" rel="stylesheet" />
+  <title>Regisztráció az MDM-en</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    /* Egyszerű alap stílusok, hogy illeszkedjen az oldalhoz */
+    body {
+      font-family: 'Lato', sans-serif;
+      background-color: #f4f4f9;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      color: #333;
+    }
+
+    .form-container {
+      background-color: white;
+      padding: 30px 40px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      width: 350px;
+      max-width: 90%;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      font-weight: 700;
+      color: #af574c; /* az előző gomb színéhez hasonló */
+    }
+
+    label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: 600;
+      color: #555;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="password"] {
+      width: 100%;
+      padding: 12px 10px;
+      margin-bottom: 20px;
+      border: 1.5px solid #ddd;
+      border-radius: 6px;
+      font-size: 1rem;
+      transition: border-color 0.3s ease;
+    }
+
+    input[type="text"]:focus,
+    input[type="email"]:focus,
+    input[type="password"]:focus {
+      border-color: #af574c;
+      outline: none;
+    }
+
+    input[type="submit"] {
+      background-color: #af574c;
+      color: white;
+      padding: 12px 0;
+      font-size: 1.1rem;
+      font-weight: 700;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      width: 100%;
+      transition: background-color 0.3s ease;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #45a049;
+    }
+
+    /* Vissza gomb stílusai */
+    .back-button {
+      margin-top: 20px;
+      display: block;
+      width: 100%;
+      padding: 12px 0;
+      background-color: #aaa;
+      color: white;
+      font-size: 1rem;
+      font-weight: 600;
+      border: none;
+      border-radius: 6px;
+      text-align: center;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .back-button:hover {
+      background-color: #888;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="form-container">
+    <h2>Regisztráció</h2>
+    <form action="/submit" method="POST">
+      <label for="name">Név:</label>
+      <input type="text" id="name" name="name" placeholder="Írd be a neved" required />
+
+      <label for="email">E-mail:</label>
+      <input type="email" id="email" name="email" placeholder="példa@domain.hu" required />
+
+      <label for="password">Jelszó:</label>
+      <input type="password" id="password" name="password" placeholder="Adj meg egy jelszót" required />
+
+      <input type="submit" value="Regisztrálok" />
+    </form>
+
+    <!-- Vissza gomb -->
+    <button class="back-button" onclick="window.location.href='index.html';">Vissza a Főoldalra oldalra</button>
+  </div>
+
+</body>
+</html>
